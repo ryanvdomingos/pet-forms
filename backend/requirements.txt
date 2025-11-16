@@ -1,0 +1,5 @@
+# Arquivo: backend/requirements.txt
+flask
+psycopg2-binary
+flask-cors
+python-dotenv
